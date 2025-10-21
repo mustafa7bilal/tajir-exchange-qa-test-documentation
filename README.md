@@ -131,7 +131,7 @@ Status: Done ✅
 *Software Quality Assurance Engineer*
 
 📧 Email: **mustafa7bilal@gmail.com**  
-🔗 LinkedIn: [[](https://www.linkedin.com/in/mustafabilal1/)]([](https://www.linkedin.com/in/mustafabilal1/))  
+🔗 LinkedIn: [https://www.linkedin.com/in/mustafabilal1/]([https://www.linkedin.com/in/mustafabilal1/]
 
 ---
 
